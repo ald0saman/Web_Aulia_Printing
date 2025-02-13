@@ -1,0 +1,25 @@
+section.kirim-undangan {
+    padding-top: 24px;
+    padding-bottom: 24px;
+    background-color: #f1f1f2;
+}
+
+section.kirim-undangan .container .kirim-undangan-form,
+section.kirim-undangan .container .kirim-undangan-daftar {
+    border-radius: 16px;
+    padding: 24px 24px;
+    background-color: #ffffff;
+}
+
+section.kirim-undangan .container .kirim-undangan-form {
+    margin-bottom: 24px;
+}
+
+section.kirim-undangan .container .kirim-undangan-form h1,
+section.kirim-undangan .container .kirim-undangan-daftar h1 {
+    font-family: cursive;
+}
+
+section.kirim-undangan .container .kirim-undangan-daftar table {
+    margin-bottom: 0px;
+}
