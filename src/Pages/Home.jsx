@@ -26,8 +26,7 @@ const Home = () => {
             Cetak Berkualitas Harga Terjangkau
           </h1>
           <p className="text-white text-center">
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sapiente,
-            minima tenetur assumenda quisquam ut esse.
+            Percetakan | Service Komputer / Laptop & Printer | Fotocopy & ATK
           </p>
           <Button href="#product">
             Lihat Produk <ArrowRight className="ms-2" size={30} />
@@ -277,9 +276,9 @@ const Home = () => {
                 kompleks Blok Plan Perkantoran, Jl. Jend. Sudirman, Palopo, Kec.
                 Marisa, Kabupaten Pohuwato, Gorontalo 96265
               </p>
-              <Button href="https://wa.me/+6282290489976" target="_blank">
+              <Button href="https://wa.me/+6282291355723" target="_blank">
                 <Whatsapp color="white" size={20} className="me-2 mb-1" />
-                +62 822 9048 9976
+                +62 822 9135 5723
               </Button>
             </div>
             <div className="col-12 col-lg-6">
