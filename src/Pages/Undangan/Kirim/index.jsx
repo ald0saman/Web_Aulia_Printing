@@ -12,7 +12,7 @@ import { Link, TextLeft, Whatsapp } from "react-bootstrap-icons";
 const KirimUndangan = () => {
     const [undaganKey, setUndaganKey] = useState("");
 
-    const [namaTamu, setNamaTamu] = useState("");
+    const [namaTamu, setNamaTamu] = useState(JSON.parse(localStorage.getItem("namaTamu"))?.join("\n") || "");
     const [daftarTamu, setDaftarTamu] = useState(JSON.parse(localStorage.getItem("namaTamu")) || []);
     const [textPengantar, setTextPengantar] = useState(localStorage.getItem("textPengantar") || `Assalamu'alaikum warahmatullahi wabarakatuh,
 Dengan penuh rasa syukur, kami mengundang Bapak/Ibu/Saudara/i *[nama]* untuk menghadiri acara kami. Berikut adalah link undangan. Untuk informasi lebih lengkap mengenai acara, silakan kunjungi:
@@ -69,7 +69,7 @@ Terima kasih atas perhatian dan kehadirannya. Jangan lupa untuk tetap menjaga ke
 
                     <Form.Group className="mb-4">
                         <Form.Label>Nama Tamu</Form.Label>
-                        <Form.Control as="textarea" rows={4} onInput={(e) => setNamaTamu(e.target.value)} />
+                        <Form.Control as="textarea" rows={4} defaultValue={namaTamu} onInput={(e) => setNamaTamu(e.target.value)} />
                         <Form.Text>* Gunakan baris baru (↵) untuk memisahkan setiap nama yang akan Anda undang.</Form.Text>
                     </Form.Group>
 
