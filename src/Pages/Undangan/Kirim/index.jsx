@@ -38,7 +38,7 @@ Terima kasih atas perhatian dan kehadirannya. Jangan lupa untuk tetap menjaga ke
     }
 
     const handleClickNamaTamu = (index, item) => {
-        let linkUndangan = `https://undangan.auliaprinting.my.id/${undaganKey}?to=${item.replace(/ /g, '%20').replace(/\./g, '%2E').replace(/,/g, '%2C').replace(/&/g, '%26')}`;
+        let linkUndangan = `https://undangan.auliaprinting.my.id/${undaganKey}/?to=${item.replace(/ /g, '%20').replace(/\./g, '%2E').replace(/,/g, '%2C').replace(/&/g, '%26')}`;
         let textPengantarEx = textPengantar.replace(/\[nama\]/g, item).replace(/\[link-undangan\]/g, linkUndangan);
 
         switch (index) {
